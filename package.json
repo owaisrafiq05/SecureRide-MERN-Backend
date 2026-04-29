@@ -1,0 +1,39 @@
+{
+  "name": "riderevive-backend",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "seed-services": "node scripts/seedServices.js",
+    "add-admin": "node --experimental-specifier-resolution=node ./scripts/addAdmin.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/owaisrafiq05/Web-Nexus-Backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/owaisrafiq05/Web-Nexus-Backend/issues"
+  },
+  "homepage": "https://github.com/owaisrafiq05/Web-Nexus-Backend#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.4.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.13.2",
+    "morgan": "^1.10.1",
+    "nodemailer": "^6.10.1",
+    "nodemon": "^3.1.9",
+    "stripe": "^18.1.0",
+    "zod": "^3.24.3"
+  }
+}
